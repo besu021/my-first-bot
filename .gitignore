@@ -1,0 +1,16 @@
+# የቦቱን ሚስጥራዊ ቁልፍ (Token) ለመደበቅ
+.env
+# Python በራሱ የሚፈጥራቸው አላስፈላጊ ፋይሎች
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment (ላይብረሪዎች ያሉበት ፎልደር)
+venv/
+env/
+ENV/
+
+# የኮምፒውተር ሲስተም ፋይሎች (አላስፈላጊ)
+.DS_Store
+Thumbs.db
